@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Hanken Grotesk", sans-serif;
+}
+
+body {
+    background: #eef2ff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 680px;
+    background: white;
+    display: flex;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.left {
+    width: 50%;
+    background: linear-gradient(180deg, #7857ff, #2e2be9);
+    color: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.left h2 {
+    opacity: 0.7;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.circle {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(180deg, rgba(255,255,255,0.25), rgba(255,255,255,0.05));
+}
+
+.circle h1 {
+    font-size: 60px;
+    font-weight: 800;
+}
+.circle p {
+    font-size: 14px;
+    opacity: 0.6;
+    margin-top: -5px;
+}
+
+.left h3 {
+    margin-top: 25px;
+    font-size: 26px;
+}
+
+.desc {
+    opacity: 0.8;
+    font-size: 15px;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.right {
+    width: 50%;
+    padding: 35px;
+}
+
+.right h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #2b2d43;
+}
+
+.stat {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    align-items: center;
+}
+
+.reaction { background: #fff6f5; color: #d86a6a; }
+.memory   { background: #fffbea; color: #d7b23a; }
+.verbal   { background: #f2fbf7; color: #49a387; }
+.visual   { background: #f3f3fd; color: #525ad8; }
+
+.score span {
+    opacity: 0.6;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 30px;
+    border: none;
+    background: #303b59;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: darkblue;
+}
+
+@media (max-width: 700px) {
+    .card {
+        flex-direction: column;
+        width: 90%;
+    }
+    .left, .right {
+        width: 100%;
+    }
+}
